@@ -67,8 +67,8 @@ Return
 Only if status === OUT
 Reset status=IN, borrowedBy=null, issuedBy=null, returnDate=null
 
-### Architecture
-This project uses MVC pattern:
+### Architecture Overview
+Client → Routes → Controllers → Models → Database
 * Models → Define data structure
 * Controllers → Handle logic
 * Routes → Handle endpoints
