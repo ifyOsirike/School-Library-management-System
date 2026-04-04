@@ -10,8 +10,8 @@ Built with Node.js, Express.js, MongoDB, and Mongoose, following a clean MVC arc
 
 Project Folder Structure
 library-system/
-│
-├── src/
+///│///
+///├── src/ ///
 │   ├── config/              # Database configuration
 │   │   └── db.js
 │   ├── models/              # Mongoose schemas
