@@ -9,38 +9,26 @@ A RESTful API for managing a school library system, including:
 Built with Node.js, Express.js, MongoDB, and Mongoose, following a clean MVC architecture.
 
 Project Folder Structure
-library-system/
-///│///
-///├── src/ ///
-│   ├── config/              # Database configuration
-│   │   └── db.js
-│   ├── models/              # Mongoose schemas
-│   │   ├── Author.js
-│   │   ├── Book.js
-│   │   ├── Student.js
-│   │   └── LibraryAttendant.js
-│   ├── controllers/         # Business logic for each model
-│   │   ├── authorController.js
-│   │   ├── bookController.js
-│   │   ├── studentController.js
-│   │   └── attendantController.js
-│   ├── routes/              # API routes
-│   │   ├── authorRoutes.js
-│   │   ├── bookRoutes.js
-│   │   ├── studentRoutes.js
-│   │   └── attendantRoutes.js
-│   ├── middleware/          # Request validation, auth, etc.
-│   │   └── validate.js
-│   └── app.js               # Express app setup
-│
-├── docs/                    # API documentation
-│   ├── swagger.json
-│   └── postman_collection.json
-│
-├── .env.example             # Environment variables template
-├── package.json             # Project dependencies
-├── server.js                # Server entry point
-└── README.md                # Project README
+├── config/
+│   └── db.js
+├── controllers/
+│   ├── attendantctrl.js
+│   ├── authorsctrl.js
+│   ├── bookctrl.js
+│   └── studentctrl.js
+├── models/
+│   ├── attendantmodel.js
+│   ├── authormodel.js
+│   ├── booksmodel.js
+│   └── studentmodel.js
+├── routes/
+│   ├── attendantroute.js
+│   ├── authorsroute.js
+│   ├── booksroute.js
+│   └── studentroute.js
+├── index.js
+├── middleware.js
+└── README.md
 
 🚀 Features
 - CRUD for Authors, Books, Students, Attendants
