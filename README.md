@@ -66,9 +66,9 @@ Response includes populated authors, student, attendant
 Return
 Only if status === OUT
 Reset status=IN, borrowedBy=null, issuedBy=null, returnDate=null
-Architecture
 
-### This project uses MVC pattern:
+### Architecture
+This project uses MVC pattern:
 * Models → Define data structure
 * Controllers → Handle logic
 * Routes → Handle endpoints
