@@ -3,7 +3,6 @@
 A simple Node.js + Express backend for managing books, authors, students, and attendants. This project follows an MVC (Model-View-Controller) structure for clean and scalable code organization.
 Project Folder Structure
 ```
-## Project Folder Structure
 ├── config/                 # Contains configuration files (e.g., database connection)
 │   └── db.js              # Sets up and exports database connection
 ├── controllers/           # Handles request logic (business logic layer)
