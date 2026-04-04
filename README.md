@@ -10,28 +10,28 @@ Built with Node.js, Express.js, MongoDB, and Mongoose, following a clean MVC arc
 
 Project Folder Structure
 ```
-├── config/
-│   └── db.js
-├── controllers/
-│   ├── attendantctrl.js
-│   ├── authorsctrl.js
-│   ├── bookctrl.js
-│   └── studentctrl.js
-├── models/
-│   ├── attendantmodel.js
-│   ├── authormodel.js
-│   ├── booksmodel.js
-│   └── studentmodel.js
-├── routes/
-│   ├── attendantroute.js
-│   ├── authorsroute.js
-│   ├── booksroute.js
-│   └── studentroute.js
-├── index.js
-├── middleware.js
-└── README.md
+Project Folder Structure
+├── config/                 # Contains configuration files (e.g., database connection)
+│   └── db.js              # Sets up and exports database connection
+├── controllers/           # Handles request logic (business logic layer)
+│   ├── attendantctrl.js   # Controller for attendant-related operations
+│   ├── authorsctrl.js     # Controller for author-related operations
+│   ├── bookctrl.js        # Controller for book-related operations
+│   └── studentctrl.js     # Controller for student-related operations
+├── models/                # Defines database schemas/models
+│   ├── attendantmodel.js  # Schema/model for attendants
+│   ├── authormodel.js     # Schema/model for authors
+│   ├── booksmodel.js      # Schema/model for books
+│   └── studentmodel.js    # Schema/model for students
+├── routes/                # Defines API routes/endpoints
+│   ├── attendantroute.js  # Routes for attendant APIs
+│   ├── authorsroute.js    # Routes for author APIs
+│   ├── booksroute.js      # Routes for book APIs
+│   └── studentroute.js    # Routes for student APIs
+├── index.js               # Main entry point of the application
+├── middleware.js          # Custom middleware functions (e.g., auth, logging)
+└── README.md              # Project documentation
 ```
-
 🚀 Features
 - CRUD for Authors, Books, Students, Attendants
 - Borrow & Return book workflow
