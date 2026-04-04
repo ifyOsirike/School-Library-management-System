@@ -42,29 +42,29 @@ library-system/
 
 API Endpoints
 Authors
-POST /authors – Create author
-GET /authors – Get all authors
-GET /authors/:id – Get single author
-PUT /authors/:id – Update author
-DELETE /authors/:id – Delete author
+* POST /authors – Create author
+* GET /authors – Get all authors
+* GET /authors/:id – Get single author
+* PUT /authors/:id – Update author
+* DELETE /authors/:id – Delete author
 
 Books
-POST /books – Create book (must include author IDs)
-GET /books – Get all books
-GET /books/:id – Get one book (populate authors)
-PUT /books/:id – Update book
-DELETE /books/:id – Delete book
-POST /books/:id/borrow – Borrow a book
-POST /books/:id/return – Return a book
+* POST /books – Create book (must include author IDs)
+* GET /books – Get all books
+* GET /books/:id – Get one book (populate authors)
+* PUT /books/:id – Update book
+* DELETE /books/:id – Delete book
+* POST /books/:id/borrow – Borrow a book
+* POST /books/:id/return – Return a book
 
 Students
-POST /students – Create student
-GET /students – Get all students
-GET /students/:id – Get single student
+* POST /students – Create student
+* GET /students – Get all students
+* GET /students/:id – Get single student
 
-Library Attendants
-POST /attendants – Create attendant
-GET /attendants – Get all attendants
+* Library Attendants
+* POST /attendants – Create attendant
+* GET /attendants – Get all attendants
 
 Borrow & Return Logic
 Borrow
