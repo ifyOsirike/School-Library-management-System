@@ -29,11 +29,10 @@ Project Folder Structure
 ├── index.js
 ├── middleware.js
 └── README.md
+
 $ ./tree-md .
 # Project tree
-
-.
- * [tree-md](./tree-md)
+. * [tree-md](./tree-md)
  * [dir2](./dir2)
    * [file21.ext](./dir2/file21.ext)
    * [file22.ext](./dir2/file22.ext)
