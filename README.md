@@ -1,6 +1,7 @@
 # Library Management API
 
 A simple Node.js + Express backend for managing books, authors, students, and attendants. This project follows an MVC (Model-View-Controller) structure for clean and scalable code organization.
+
 Project Folder Structure
 ```
 ├── config/                 # Contains configuration files (e.g., database connection)
