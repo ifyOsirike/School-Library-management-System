@@ -9,7 +9,8 @@ A RESTful API for managing a school library system, including:
 Built with Node.js, Express.js, MongoDB, and Mongoose, following a clean MVC architecture.
 
 Project Folder Structure
-```├── config/
+```
+├── config/
 │   └── db.js
 ├── controllers/
 │   ├── attendantctrl.js
@@ -29,7 +30,7 @@ Project Folder Structure
 ├── index.js
 ├── middleware.js
 └── README.md
-
+```
 
 🚀 Features
 - CRUD for Authors, Books, Students, Attendants
