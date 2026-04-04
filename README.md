@@ -9,27 +9,36 @@ A RESTful API for managing a school library system, including:
 Built with Node.js, Express.js, MongoDB, and Mongoose, following a clean MVC architecture.
 
 library-system/
-├── config/
-│   └── db.js                  # MongoDB connection
-├── controllers/
-│   ├── authorController.js
-│   ├── bookController.js
-│   ├── studentController.js
-│   └── attendantController.js
-├── models/
-│   ├── Author.js
-│   ├── Book.js
-│   ├── Student.js
-│   └── LibraryAttendant.js
-├── routes/
-│   ├── authorRoutes.js
-│   ├── bookRoutes.js
-│   ├── studentRoutes.js
-│   └── attendantRoutes.js
-├── services/ (optional)
-├── .env
-├── server.js
-└── package.json
+│
+├─ config/
+│   └─ db.js
+│
+├─ controllers/
+│   ├─ authorController.js
+│   ├─ bookController.js
+│   ├─ studentController.js
+│   └─ attendantController.js
+│
+├─ models/
+│   ├─ authorModel.js
+│   ├─ bookModel.js
+│   ├─ studentModel.js
+│   └─ attendantModel.js
+│
+├─ routes/
+│   ├─ authorRoutes.js
+│   ├─ bookRoutes.js
+│   ├─ studentRoutes.js
+│   └─ attendantRoutes.js
+│
+├─ middleware/
+│   └─ errorMiddleware.js
+│
+├─ .env
+├─ server.js
+├─ package.json
+├─ README.md
+└─ library-system.postman_collection.json
 
 🚀 Features
 - CRUD for Authors, Books, Students, Attendants
