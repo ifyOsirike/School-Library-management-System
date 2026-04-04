@@ -10,35 +10,36 @@ Built with Node.js, Express.js, MongoDB, and Mongoose, following a clean MVC arc
 
 library-system/
 │
-├─ config/
-│   └─ db.js
+├── src/
+│   ├── config/
+│   │   └── db.js
+│   ├── models/
+│   │   ├── Author.js
+│   │   ├── Book.js
+│   │   ├── Student.js
+│   │   └── LibraryAttendant.js
+│   ├── controllers/
+│   │   ├── authorController.js
+│   │   ├── bookController.js
+│   │   ├── studentController.js
+│   │   └── attendantController.js
+│   ├── routes/
+│   │   ├── authorRoutes.js
+│   │   ├── bookRoutes.js
+│   │   ├── studentRoutes.js
+│   │   └── attendantRoutes.js
+│   ├── middleware/
+│   │   └── validate.js
+│   └── app.js
 │
-├─ controllers/
-│   ├─ authorController.js
-│   ├─ bookController.js
-│   ├─ studentController.js
-│   └─ attendantController.js
+├── docs/
+│   ├── swagger.json
+│   └── postman_collection.json
 │
-├─ models/
-│   ├─ authorModel.js
-│   ├─ bookModel.js
-│   ├─ studentModel.js
-│   └─ attendantModel.js
-│
-├─ routes/
-│   ├─ authorRoutes.js
-│   ├─ bookRoutes.js
-│   ├─ studentRoutes.js
-│   └─ attendantRoutes.js
-│
-├─ middleware/
-│   └─ errorMiddleware.js
-│
-├─ .env
-├─ server.js
-├─ package.json
-├─ README.md
-└─ library-system.postman_collection.json
+├── .env.example
+├── package.json
+├── server.js
+└── README.md
 
 🚀 Features
 - CRUD for Authors, Books, Students, Attendants
